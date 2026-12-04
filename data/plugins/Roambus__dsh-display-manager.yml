@@ -1,0 +1,6 @@
+url: https://github.com/Roambus/dsh-display-manager
+name: Roambus/dsh-display-manager
+category: ui
+description:
+  en: Fold the sidebar panel list behind a slim grip, and choose entry by entry which plugins appear in the sidebar, the conversation header and footer, the tab row and Settings — display only, it never enables or disables a plugin.
+  zh: 侧栏面板列表可由一条细折叠条收起，并可逐条选择哪些插件出现在左侧栏、对话窗口顶部与底部、标签栏和设置页——只管显示，不启用或停用任何插件。
